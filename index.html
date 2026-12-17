@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KidSpark Studio — KidSpark Global Shorts Starter Kit</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --primary: #4a90e2;
+      --accent: #f7c948;
+      --mint: #52b788;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 24px 20px; }
+    header, section, footer { margin-bottom: 36px; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin-bottom: 12px; }
+    h2 { font-size: 1.45rem; margin-bottom: 12px; }
+    p { color: var(--muted); margin-bottom: 12px; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .price-box {
+      background: #fffbeb;
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .price { font-size: 2rem; font-weight: 700; color: var(--text); margin: 8px 0; }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+    }
+    summary { font-weight: 600; cursor: pointer; }
+    footer { text-align: center; font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="badge">KidSpark Studio • Digital Toolkit</span>
+      <h1>Turn Simple Kids' Ideas Into Structured YouTube Shorts</h1>
+      <p>A practical production kit with a 5-step SOP, script and storyboard templates, a 30-day content calendar, and a child-content quality checklist.</p>
+      <a id="cta-primary" class="btn" href="#pricing">Get the Starter Kit</a>
+    </header>
+
+    <section id="problem">
+      <h2>Problem Statement & Consequences</h2>
+      <p>Many creators start a kids' Shorts channel with excitement, then stall because characters change between clips, scripts run too long or too vague, and daily posting feels overwhelming.</p>
+      <p>Without a repeatable workflow, each video takes hours of guesswork—leading to inconsistent publishing and stalled momentum.</p>
+    </section>
+
+    <section id="questions">
+      <h2>Questions You Might Be Asking</h2>
+      <ul>
+        <li>How do I structure a 30–55 second kids' story so it stays clear from start to finish?</li>
+        <li>How can I plan a full month of topics without burning out?</li>
+        <li>What should I check before publishing to keep pacing calm and appropriate?</li>
+      </ul>
+    </section>
+
+    <section id="solution">
+      <h2>Product Introduction & Solution</h2>
+      <p><strong>KidSpark Global Shorts Starter Kit</strong> gives you a clear system from idea to upload—combining repeatable story beats, scene-by-scene planning, and a 30-day schedule.</p>
+    </section>
+
+    <section id="features-benefits" class="grid">
+      <div class="card">
+        <h2>Key Features</h2>
+        <ul>
+          <li>5-Step Short Production SOP</li>
+          <li>6-Scene Storyboard & Script Template</li>
+          <li>30-Day Rotating Content Calendar</li>
+          <li>Child-Content Quality Checklist</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Practical Benefits</h2>
+        <ul>
+          <li>Faster drafting with clear scene beats</li>
+          <li>Consistent character & tone across episodes</li>
+          <li>Calm, age-appropriate pacing focus</li>
+          <li>Ready-to-adapt structure for global audiences</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="preview">
+      <h2>Product Preview & Before / After Transformation</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Before</strong>
+          <p>Scattered notes, shifting character details, and irregular uploads.</p>
+        </div>
+        <div class="card">
+          <strong>After</strong>
+          <p>Structured 45-second scripts, mapped scenes, and a 30-day publishing rhythm.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="price-box">
+      <h2>Pricing & Offer</h2>
+      <p>Includes the complete KidSpark Global Shorts Starter Kit (SOP, Storyboard Templates, 30-Day Calendar, and Quality Checklist).</p>
+      <div class="price" id="display-price">$15</div>
+      <p>No income or view-count guarantees—built as a practical workflow toolkit for creators.</p>
+      <a id="checkout-btn" class="btn" href="REPLACE_WITH_YOUR_CHECKOUT_URL">Proceed to Checkout</a>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>Do I need expensive animation software to use this kit?</summary>
+        <p>No. The templates and storyboards work with whatever video, illustration, or editing tools you already use.</p>
+      </details>
+      <details>
+        <summary>Does buying this kit guarantee views or monetization?</summary>
+        <p>No. Platform reach and monetization depend on YouTube policies, audience response, and your consistent execution.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Ready to Start Your Next Short?</h2>
+      <p>Set your checkout link in the script configuration below and launch your page.</p>
+      <a class="btn" href="#pricing">Review Offer</a>
+    </section>
+
+    <footer>
+      <p>KidSpark Studio • Calm, Clever Stories for Little Minds.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Edit this configuration object before publishing
+    const CONFIG = {
+      checkoutUrl: "REPLACE_WITH_YOUR_CHECKOUT_URL",
+      priceLabel: "$15"
+    };
+    const checkoutEl = document.getElementById("checkout-btn");
+    const priceEl = document.getElementById("display-price");
+    if (checkoutEl && CONFIG.checkoutUrl) checkoutEl.href = CONFIG.checkoutUrl;
+    if (priceEl && CONFIG.priceLabel) priceEl.textContent = CONFIG.priceLabel;
+  </script>
+</body>
+</html>
